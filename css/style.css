@@ -1229,3 +1229,78 @@ html body .site-header .header-top p {
 html:lang(ja) .original-name {
     display: none;
 }
+
+
+
+
+/* PCではLanguageボタンを非表示 */
+.language-toggle {
+  display: none;
+}
+
+/* スマホ専用ヘッダー */
+@media screen and (max-width: 767px) {
+
+  .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 10px;
+    box-sizing: border-box;
+  }
+
+  /* 寅のロゴ */
+  .header-top .tora-logo {
+    width: 30px;
+    flex-shrink: 0;
+  }
+
+  /* 参寅の店名 */
+  .header-top .site-logo {
+    width: 48px;
+    flex-shrink: 0;
+  }
+
+  /* サブタイトル */
+  .header-top p {
+    font-size: clamp(8px, 2.6vw, 12px);
+    white-space: nowrap;
+    margin: 0;
+  }
+
+  /* Languageボタン */
+  .language-toggle {
+    display: block;
+    margin-left: auto;
+    margin-top: 6px;
+    padding: 6px 12px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  /* 言語ボタンを普段は隠す */
+  .language-switch {
+    display: none;
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+    margin: 0;
+  }
+
+  /* Languageを押したときに表示 */
+  .language-switch.open {
+    display: flex;
+  }
+
+  .lang-btn {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+
+}

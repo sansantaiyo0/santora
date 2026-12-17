@@ -2506,3 +2506,31 @@ const savedLanguage =
 
 changeLanguage(savedLanguage);
 
+
+
+// スマホ用Languageボタンの開閉
+document.addEventListener("DOMContentLoaded", () => {
+  const languageToggle = document.querySelector(".language-toggle");
+  const languageSwitch = document.querySelector(".language-switch");
+
+  if (!languageToggle || !languageSwitch) return;
+
+  languageToggle.addEventListener("click", () => {
+    const isOpen = languageSwitch.classList.toggle("open");
+
+    languageToggle.textContent = isOpen
+      ? "Language ▴"
+      : "Language ▾";
+
+    languageToggle.setAttribute("aria-expanded", isOpen);
+  });
+
+  // 言語を選択したら閉じる
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      languageSwitch.classList.remove("open");
+      languageToggle.textContent = "Language ▾";
+      languageToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+});
