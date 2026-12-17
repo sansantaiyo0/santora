@@ -1252,13 +1252,13 @@ html:lang(ja) .original-name {
 
   /* 寅のロゴ */
   .header-top .tora-logo {
-    width: 33px;
+    width: 35px;
     flex-shrink: 0;
   }
 
   /* 参寅の店名 */
   .header-top .site-logo {
-    width: 51px;
+    width: 55px;
     flex-shrink: 0;
   }
 
