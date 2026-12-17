@@ -1304,3 +1304,38 @@ html:lang(ja) .original-name {
   }
 
 }
+
+/* スマホ版：写真2枚のメニュー */
+@media screen and (max-width: 767px) {
+
+  .menu-item.double-photo {
+    display: grid;
+    grid-template-columns: 40% minmax(0, 1fr);
+    gap: 10px 15px;
+    align-items: center;
+  }
+
+  .double-photo > img {
+    grid-column: 1;
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .double-photo > img:nth-of-type(1) {
+    grid-row: 1;
+  }
+
+  .double-photo > img:nth-of-type(2) {
+    grid-row: 2;
+  }
+
+  .double-photo > .menu-text {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 100%;
+    min-width: 0;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+}
