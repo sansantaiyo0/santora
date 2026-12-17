@@ -1356,3 +1356,36 @@ html:lang(ja) .original-name {
     object-fit: cover;
     margin: 0;
 }
+
+
+/* スマホ版：メニュー文字調整 */
+@media screen and (max-width: 767px) {
+
+    .menu-item {
+        gap: 12px;
+    }
+
+    .menu-text {
+        min-width: 0;
+    }
+
+    .menu-text h3 {
+        font-size: 16px;
+        line-height: 1.5;
+        word-break: normal;
+        line-break: strict;
+        overflow-wrap: anywhere;
+    }
+
+    .menu-text p {
+        font-size: 13px;
+        line-height: 1.6;
+        word-break: normal;
+        line-break: strict;
+        overflow-wrap: anywhere;
+    }
+
+    .menu-item.double-photo {
+        gap: 10px 12px;
+    }
+}
