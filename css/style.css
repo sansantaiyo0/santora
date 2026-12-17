@@ -1339,3 +1339,9 @@ html:lang(ja) .original-name {
     overflow-wrap: anywhere;
   }
 }
+
+@media screen and (max-width: 767px) {
+    .menu-item.double-photo {
+        border: 3px solid red;
+    }
+}
