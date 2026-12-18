@@ -2558,3 +2558,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+
+// スマホ版：トップ写真のパララックス効果
+function mobileParallax() {
+    if (window.innerWidth > 767 ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    document.querySelectorAll(".food-hero").forEach(hero => {
+        const rect = hero.getBoundingClientRect();
+
+        const position = Math.max(
+            0,
+            Math.min(100, 50 + (100 - rect.top) * 0.2)
+        );
+
+        hero.style.setProperty("--hero-y", position + "%");
+    });
+}
+
+window.addEventListener("scroll", mobileParallax, { passive: true });
+window.addEventListener("resize", mobileParallax);
+window.addEventListener("load", mobileParallax);

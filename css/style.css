@@ -1434,7 +1434,7 @@ html:lang(ja) .original-name {
         padding: 15px 10px !important;
         background-attachment: scroll !important;
         background-size: cover !important;
-        background-position: center !important;
+        background-position: center var(--hero-y, 50%) !important;
     }
 
     .food-hero-text h2 {
