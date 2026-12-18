@@ -1230,7 +1230,35 @@ html:lang(ja) .original-name {
     display: none;
 }
 
+.order-info {
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #c9b995;
+}
 
+.order-notice {
+  font-weight: normal;
+}
+
+.hospitality {
+  margin-top: 24px;
+  padding: 20px 15px;
+  text-align: center;
+  background-color: #eee8d7;
+  border-radius: 8px;
+}
+
+.hospitality h4 {
+  color: #92752c;
+  font-size: 1.1rem;
+  margin: 0 0 15px;
+}
+
+.hospitality p {
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin: 10px 0;
+}
 
 
 /* PCではLanguageボタンを非表示 */
@@ -1305,7 +1333,24 @@ html:lang(ja) .original-name {
 
 }
 
+/* スマホ版：写真サイズ調整 */
+@media screen and (max-width: 767px) {
 
+    .menu-item img {
+        width: 135px !important;
+        height: 135px !important;
+        object-fit: cover;
+    }
+
+    .menu-item.double-photo {
+        grid-template-columns: 135px minmax(0, 1fr);
+    }
+
+    .menu-item.double-photo > img {
+        width: 135px !important;
+        height: 135px !important;
+    }
+}
 
 /* スマホ版：写真2枚のメニュー */
 @media screen and (max-width: 767px) {
@@ -1387,5 +1432,29 @@ html:lang(ja) .original-name {
 
     .menu-item.double-photo {
         gap: 10px 12px;
+    }
+}
+
+
+/* スマホ版：トップ写真の調整 */
+@media screen and (max-width: 767px) {
+
+.food-hero,
+.food-hero.drink-hero,
+.food-hero.guide-hero {
+    height: 240px;
+    min-height: 0;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+}
+
+    .food-hero-text h2 {
+        font-size: 22px;
+    }
+
+    .food-hero-text p {
+        font-size: 12px;
+        line-height: 1.7;
     }
 }
