@@ -618,6 +618,9 @@ const translations = {
     watashiBashiDesc: "食器の上に箸を渡して置くこと。",
     chopsticksRestTitle: "箸置きの使い方",
     chopsticksRestDesc: "箸を使わないときは、箸置きに置きましょう。箸置きがない場合は、箸袋を折って代用することもできます。",
+
+    footerOfficial: "炭寅コーポレーション 公式サイト ↗",
+    footerShop: "参寅の店舗情報を検索 ↗",
   },
 
 
@@ -1242,7 +1245,10 @@ const translations = {
     watashiBashiDesc: "Placing chopsticks across the dish.",
     chopsticksRestTitle: "How to Use a Chopstick Rest",
     chopsticksRestDesc: "When you’re not using your chopsticks, place them on a chopstick rest. If there is no chopstick rest available, you can fold the chopstick wrapper to use as a substitute.",
-  },
+
+    footerOfficial: "炭寅コーポレーション Official Website ↗",
+    footerShop: "Find 参寅 on Google ↗",
+},
 
 
 
@@ -1866,6 +1872,9 @@ const translations = {
     watashiBashiDesc: "将筷子横放在餐具上。",
     chopsticksRestTitle: "筷架的使用方法",
     chopsticksRestDesc: "不使用筷子时，请将其放在筷架上。如果没有筷架，也可以将筷子袋折叠起来代替。",
+
+    footerOfficial: "炭寅コーポレーション 官方网站 ↗",
+    footerShop: "搜索参寅门店信息 ↗",
   },
 
 
@@ -2490,6 +2499,9 @@ const translations = {
     watashiBashiDesc: "그릇 위에 젓가락을 가로질러 놓는 것.",
     chopsticksRestTitle: "젓가락 받침 사용법",
     chopsticksRestDesc: "젓가락을 사용하지 않을 때는 젓가락 받침에 올려두세요. 젓가락 받침이 없는 경우에는 젓가락 봉투를 접어서 대신 사용할 수도 있습니다.",
+
+    footerOfficial: "炭寅コーポレーション 공식 홈페이지 ↗",
+    footerShop: "参寅 매장 정보 검색 ↗",
   }
 };
 

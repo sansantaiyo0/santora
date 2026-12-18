@@ -1448,3 +1448,140 @@ html:lang(ja) .original-name {
         margin: 5px 0;
     }
 }
+
+
+
+/* フッター */
+.site-footer {
+    background-color: #bfa032;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px 25px;
+}
+
+/* ロゴ */
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-logo img:first-child {
+    width: 45px;
+    height: auto;
+}
+
+.footer-logo img:last-child {
+    width: 110px;
+    height: auto;
+}
+
+/* キャッチコピー */
+.footer-copy {
+    font-size: 13px;
+    margin: 15px 0 35px;
+}
+
+/* ページリンク */
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    margin-bottom: 40px;
+}
+
+.footer-nav a {
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer-nav a:hover {
+    opacity: 0.7;
+}
+
+/* 制作クレジット */
+.footer-credit {
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    padding-top: 25px;
+    font-size: 12px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+.footer-credit p {
+    margin: 4px 0;
+}
+
+/* 著作権表記 */
+.footer-copyright {
+    font-size: 10px;
+    margin-top: 25px;
+}
+
+/* スマホ版 */
+@media screen and (max-width: 767px) {
+    .site-footer {
+        padding: 40px 15px 20px;
+    }
+
+    .footer-nav {
+        gap: 12px 18px;
+    }
+
+    .footer-nav a {
+        font-size: 12px;
+    }
+
+    .footer-copy {
+        font-size: 11px;
+    }
+
+    .footer-credit {
+        font-size: 11px;
+    }
+}
+
+
+/* フッターの文字に影 */
+.site-footer {
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.35);
+}
+
+/* フッターのロゴに影 */
+.footer-logo img {
+    filter: drop-shadow(2px 3px 5px rgba(0, 0, 0, 0.35));
+}
+
+
+/* フッター：外部リンク */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px 30px;
+    margin: 30px 0 40px;
+}
+
+.footer-links a {
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.footer-links a:hover {
+    opacity: 0.7;
+}
+
+/* スマホ版 */
+@media screen and (max-width: 767px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 18px;
+        margin: 25px 0 35px;
+    }
+}
